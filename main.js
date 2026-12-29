@@ -20,11 +20,11 @@ const SPOTLIGHT_SLIDES = [
     price: '¥680 · 资深技师一对一定制'
   },
   {
-    bg: 'assets/images/space-tea.jpg',
-    preview: 'assets/images/space-display.jpg',
-    tag: '疗愈护理 · MOANO RITUAL',
-    title: 'Moano 净手 · 净足礼 SPA',
-    desc: '从温润洁净、细腻去角质到深层保湿修护，在静谧私享包房中完成身心松弛。',
+    bg: 'assets/images/space-double.jpg',
+    preview: 'assets/images/service-bandi-spa.jpg',
+    tag: '疗愈护理 · BANDI RITUAL',
+    title: 'BANDI 净手 · 净足礼 SPA',
+    desc: '严选韩国沙龙级 BANDI Switual 与花维植萃护理体系，在静谧私享包房中完成身心松弛。',
     price: '王牌高复购护理 · 会员专享礼遇'
   }
 ];
@@ -138,7 +138,7 @@ const QUOTES = [
 const STUDIOS = {
   binjiang: {
     name: '长沙 · 滨江万科旗舰店（直营标杆）',
-    tag: '直营旗舰店 · 4D 美甲 / 日式美睫 / 手足 SPA',
+    tag: '直营旗舰店 · 4D 美甲 / 日式美睫 / BANDI 手足 SPA',
     addr: '湖南省长沙市岳麓区滨江万科商圈（含独立技术总监包房 & 双人私享 SPA 房）',
     hours: '营业时间：10:00 — 21:00（支持提前预约黄金时段）',
     img: 'assets/images/hero-storefront.jpg'
@@ -148,35 +148,35 @@ const STUDIOS = {
     tag: '直营门店 · 高端社区与品质商圈标杆',
     addr: '湖南省长沙市岳麓区梅溪湖核心商圈',
     hours: '营业时间：10:00 — 21:00（三店会员储值与权益卡通用）',
-    img: 'assets/images/space-vip.jpg'
+    img: 'assets/images/store-meixihu.jpg'
   },
   beichen: {
     name: '长沙 · 北辰直营店',
     tag: '直营门店 · 静谧侘寂美学空间',
     addr: '湖南省长沙市开福区北辰三角洲核心商圈',
     hours: '营业时间：10:00 — 21:00（全员通过朱莉商学院考核上岗）',
-    img: 'assets/images/space-display.jpg'
+    img: 'assets/images/store-beichen.jpg'
   },
   chongqing: {
     name: '重庆 · 品牌授权门店',
     tag: '全国拓展 · 西南区域标杆店',
     addr: '重庆市核心高端商业综合体（统一空间视觉与总部运营体系）',
     hours: '营业时间：10:00 — 21:00',
-    img: 'assets/images/space-double.jpg'
+    img: 'assets/images/store-chongqing.jpg'
   },
   nanchang: {
     name: '南昌 · 品牌授权门店',
     tag: '全国拓展 · 华中区域标杆店',
     addr: '江西省南昌市核心高端商业综合体',
     hours: '营业时间：10:00 — 21:00',
-    img: 'assets/images/space-tea.jpg'
+    img: 'assets/images/store-nanchang.jpg'
   },
   huaian: {
     name: '江苏淮安 · 品牌授权门店',
     tag: '全国拓展 · 华东区域标杆店',
     addr: '江苏省淮安市核心品质商圈（全套总部配货与督导驻店支持）',
     hours: '营业时间：10:00 — 21:00',
-    img: 'assets/images/hero-lounge.jpg'
+    img: 'assets/images/store-huaian.jpg'
   }
 };
 

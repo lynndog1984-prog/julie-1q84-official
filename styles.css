@@ -879,6 +879,22 @@ button {
   min-height: 460px;
 }
 
+.story-media.academy-media {
+  background-color: #ece9e4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.story-media.academy-media img {
+  object-fit: contain;
+  max-height: 540px;
+  min-height: auto;
+  width: auto;
+  border-radius: 4px;
+  box-shadow: 0 12px 32px rgba(26, 24, 25, 0.08);
+}
+
 .story-body {
   display: flex;
   flex-direction: column;
